@@ -1,0 +1,13 @@
+[Unit]
+Description=TigerVNC sur l'affichage :%i
+After=network.target
+
+[Service]
+Type=simple
+User=debcheikh
+ExecStart=/usr/bin/vncserver :%i -fg -localhost yes -geometry 1280x720
+ExecStop=/usr/bin/vncserver -kill :%i
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
