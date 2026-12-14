@@ -1,0 +1,6 @@
+*.pass
+*.key
+id_*
+!*.pub
+.env
+secrets/
