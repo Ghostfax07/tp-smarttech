@@ -1,0 +1,12 @@
+$TTL 604800
+@       IN SOA  srv.glsi.lan. admin.glsi.lan. (
+                2026121401 ; serial
+                604800
+                86400
+                2419200
+                604800 )
+@       IN NS   srv.glsi.lan.
+
+10      IN PTR  srv.glsi.lan.
+1       IN PTR  pc-win.glsi.lan.
+50      IN PTR  cli-linux.glsi.lan.

@@ -1,0 +1,15 @@
+$TTL 604800
+@       IN SOA  srv.glsi.lan. admin.glsi.lan. (
+                2026121401 ; serial
+                604800
+                86400
+                2419200
+                604800 )
+@       IN NS   srv.glsi.lan.
+
+srv       IN A     192.168.56.10
+pc-win    IN A     192.168.56.1
+cli-linux IN A     192.168.56.50
+
+fichiers  IN CNAME srv
+bureau    IN CNAME srv
