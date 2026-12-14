@@ -1,0 +1,29 @@
+# Matrice des droits SMARTTECH (glsi.lan)
+# acces : rw = lecture et écriture, r = lecture seule
+
+groupes:
+  - glsi
+  - direction
+
+utilisateurs:
+  bouki:
+    groupes: [glsi]
+  toto:
+    groupes: [glsi]
+  dg:
+    groupes: [glsi, direction]
+
+partages:
+  projets:
+    chemin: /srv/samba/projets
+    acces:
+      glsi: rw
+  direction:
+    chemin: /srv/samba/direction
+    chiffrement: obligatoire
+    acces:
+      direction: rw
+  homes:
+    chemin: /home
+    acces:
+      proprietaire: rw
